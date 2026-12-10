@@ -1,0 +1,21 @@
+{
+  "model_type": "RandomForestRegressor",
+  "target": "energy_kwh",
+  "target_unit": "kWh per measured workload",
+  "input_features": [
+    "input_tokens",
+    "output_tokens",
+    "batch_size",
+    "request_count",
+    "max_runtime_tokens",
+    "tokens_per_request",
+    "output_input_ratio",
+    "total_workload_tokens",
+    "model"
+  ],
+  "training_rows": 1764,
+  "model_count": 13,
+  "random_state": 42,
+  "scikit_learn_version": "1.10.0",
+  "evaluation_performed": false
+}
